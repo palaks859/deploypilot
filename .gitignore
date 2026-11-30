@@ -1,4 +1,4 @@
-﻿.env
+.env
 *.log
 .DS_Store
 node_modules/
@@ -8,3 +8,10 @@ __pycache__/
 .terraform/
 *.tfstate
 *.tfstate.backup
+
+# Local virtualenvs, databases, and build outputs
+taskflow_dev.db
+*.db
+app/backend/.venv/
+app/frontend/node_modules/
+app/frontend/dist/

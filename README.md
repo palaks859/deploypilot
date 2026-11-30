@@ -1,11 +1,12 @@
 ﻿# DeployPilot
 
-Automated CI/CD, infrastructure provisioning, observability, self-healing scripts, and deployment control dashboard for **DocuMind**.
+Standalone CI/CD, monitoring, and self-healing platform deploying **TaskFlow** (React frontend, FastAPI backend, PostgreSQL, Redis).
 
 ## Repository Structure
-- /app — DocuMind application code, Dockerfiles, and docker-compose.yml
-- /infra — Infrastructure as Code (Terraform / Ansible) for server & network setup
-- /monitoring — Prometheus, Grafana, Alertmanager, and logging configs
-- /scripts — Scheduled backups, cleanup, health watchers, and Telegram alerts
-- /dashboard — DeployPilot React dashboard + lightweight API backend
-- /docs — Architecture diagram, runbooks, and phase notes
+- pp/ — TaskFlow application (frontend + FastAPI backend)
+- infra/ — Terraform / Ansible infrastructure definitions
+- monitoring/ — Prometheus, Grafana, and Alertmanager configurations
+- scripts/ — Backup, cleanup, self-healing, and reporting scripts
+- dashboard/ — DeployPilot React dashboard + API service
+- .github/workflows/ — GitHub Actions CI/CD workflows
+- docs/ — Architecture diagram, screenshots, and demo assets
